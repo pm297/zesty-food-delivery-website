@@ -1,0 +1,267 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Details — Masala Dosa — Zesty</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E89B1E',
+        'on-accent': '#261814',
+        'success': '#2A6F4E',
+        'on-success': '#FFFFFF',
+        'success-container': '#E3F2EA',
+        'on-success-container': '#14422C',
+        'light-primary': '#AC2D00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D04418',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#964730',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD997C',
+        'light-on-secondary-container': '#762F1A',
+        'light-tertiary': '#005FA0',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0078C9',
+        'light-on-tertiary-container': '#FDFCFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#261814',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EFD4CE',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FFE9E4',
+        'light-surface-container-high': '#FDE2DB',
+        'light-surface-container-highest': '#F8DDD6',
+        'light-on-surface': '#261814',
+        'light-surface-variant': '#FFDBD1',
+        'light-on-surface-variant': '#5A413A',
+        'light-outline': '#8E7068',
+        'light-outline-variant': '#E2BFB5',
+        'light-inverse-surface': '#3D2D28',
+        'light-inverse-on-surface': '#FFEDE8',
+        'light-inverse-primary': '#FFB5A0',
+        'dark-primary': '#FFB5A0',
+        'dark-on-primary': '#5F1500',
+        'dark-primary-container': '#F75F32',
+        'dark-on-primary-container': '#240400',
+        'dark-secondary': '#FFB5A0',
+        'dark-on-secondary': '#5B1B07',
+        'dark-secondary-container': '#78301B',
+        'dark-on-secondary-container': '#FF9B7E',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#3595EB',
+        'dark-on-tertiary-container': '#000E20',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100C',
+        'dark-on-background': '#F8DDD6',
+        'dark-surface': '#1D100C',
+        'dark-surface-dim': '#1D100C',
+        'dark-surface-bright': '#463531',
+        'dark-surface-container-lowest': '#170B08',
+        'dark-surface-container-low': '#261814',
+        'dark-surface-container': '#2B1C18',
+        'dark-surface-container-high': '#362622',
+        'dark-surface-container-highest': '#41312C',
+        'dark-on-surface': '#F8DDD6',
+        'dark-surface-variant': '#5A413A',
+        'dark-on-surface-variant': '#E2BFB5',
+        'dark-outline': '#A98A81',
+        'dark-outline-variant': '#5A413A',
+        'dark-inverse-surface': '#F8DDD6',
+        'dark-inverse-on-surface': '#3D2D28',
+        'dark-inverse-primary': '#B02E00',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-light-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Hero Image with Floating Contextual Back & Favorite -->
+    <div class="relative h-64 w-full">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJAWhM49Ro82I1XnBwxrfuAABjc0zobsN0vaQJRvcwLkuLe7y6Q7j8rlFNgef5GOZAFhmdIV0B5ta8twjOsanIFd5KUBudyOdcqqTIy3FflzL617rdxM2jDr2Gd8cYwzQqfMEIFE1QRLqa9dSY_VL3LKuoq3ZdSjCwSSDx-tKQ8blolW6TehlGRCSff3OTZhrT2kmE3isI16o5PtzmsMI4g9hRUXyzM0iup0IWnKnuP1hPhuz_lwzxiA" alt="Crisp Masala Dosa from Dakshin Tiffin &amp; Dosa" class="w-full h-full object-cover">
+      <div class="absolute top-4 left-4 right-4 flex items-center justify-between">
+        <!-- COMPONENT: button-icon -->
+        <a href="/restaurants/" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Go back" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </a>
+        <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Save dish" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">favorite_border</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Dish Content -->
+    <main class="flex-1 px-page-margin pt-5 pb-28 flex flex-col gap-6">
+      <!-- Title & Meta -->
+      <section class="flex flex-col gap-2">
+        <div class="flex items-center justify-between gap-2">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Dakshin Tiffin &amp; Dosa</span>
+          <div class="inline-flex items-center gap-1">
+            <span class="material-symbols-outlined text-body-md text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">4.8 (245)</span>
+          </div>
+        </div>
+        <div class="flex items-center justify-between gap-3">
+          <h1 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface text-balance">Ghee Roast Masala Dosa</h1>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums shrink-0">$11.50</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Crisp fermented rice-and-lentil crepe roasted in pure ghee, filled with spiced potato masala. Served with coconut chutney, tomato chutney, and hot sambar.
+        </p>
+        <div class="flex items-center gap-2 pt-1">
+          <span data-design-text-token="label-sm" class="rounded-full bg-light-surface-container-low px-3 py-1 font-label text-label-sm text-light-on-surface-variant tabular-nums">480 kcal</span>
+          <span data-design-text-token="label-sm" class="rounded-full bg-light-surface-container-low px-3 py-1 font-label text-label-sm text-light-on-surface-variant">15–22 min</span>
+        </div>
+      </section>
+
+      <!-- Dosa Style (Required Radio Group) -->
+      <section class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Roast style</h2>
+          <span data-design-text-token="label-sm" class="rounded-full bg-light-surface-container px-2.5 py-0.5 font-label text-label-sm text-light-on-surface-variant">Required</span>
+        </div>
+        <div class="flex flex-col gap-2">
+          <label class="flex items-center justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3 cursor-pointer">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Classic crisp</span>
+            <input type="radio" name="roast" class="text-light-primary focus:ring-light-primary">
+          </label>
+          <label class="flex items-center justify-between rounded-md bg-light-surface-container-lowest border border-light-primary px-4 py-3 cursor-pointer">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Ghee roast (Chef&#39;s pick)</span>
+            <input type="radio" name="roast" checked class="text-light-primary focus:ring-light-primary">
+          </label>
+          <label class="flex items-center justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3 cursor-pointer">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Mysore spicy podi</span>
+            <input type="radio" name="roast" class="text-light-primary focus:ring-light-primary">
+          </label>
+        </div>
+      </section>
+
+      <!-- Add-ons (Optional Checkboxes) -->
+      <section class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Add sides</h2>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Optional</span>
+        </div>
+        <div class="flex flex-col gap-2">
+          <label class="flex items-center justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3 cursor-pointer">
+            <div class="flex items-center gap-3">
+              <input type="checkbox" class="rounded-xs border-light-outline-variant text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Medu vada (2 pcs)</span>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">+$3.50</span>
+          </label>
+          <label class="flex items-center justify-between rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3 cursor-pointer">
+            <div class="flex items-center gap-3">
+              <input type="checkbox" class="rounded-xs border-light-outline-variant text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Madras filter coffee</span>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">+$2.95</span>
+          </label>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sticky Bottom Action Dock -->
+    <footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-3 flex items-center gap-3">
+      <!-- COMPONENT: stepper-standard -->
+      <div role="group" aria-labelledby="stp-dosa-label" data-component-id="stepper-standard" data-component-type="stepper" data-component-variant="standard" class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant p-1 shrink-0">
+        <span id="stp-dosa-label" data-design-text-token="label-md" class="sr-only font-label text-label-md">Quantity</span>
+        <button type="button" aria-label="Decrease quantity" disabled class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest text-light-on-surface disabled:opacity-40">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+        </button>
+        <input type="number" inputmode="numeric" min="1" max="10" step="1" value="1" aria-label="Quantity" class="w-7 text-center bg-transparent border-0 p-0 font-label text-label-lg text-light-on-surface tabular-nums focus:ring-0">
+        <button type="button" aria-label="Increase quantity" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+        </button>
+      </div>
+
+      <!-- COMPONENT: button-with-icon -->
+      <a href="/cart/" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="flex-1 inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-3.5 min-h-12 font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+        <span data-design-text-token="label-lg" class="tabular-nums">Add $11.50</span>
+      </a>
+    </footer>
+  </div>
+
+
+</body></html>

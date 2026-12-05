@@ -1,0 +1,275 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment — Zesty</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E89B1E',
+        'on-accent': '#261814',
+        'success': '#2A6F4E',
+        'on-success': '#FFFFFF',
+        'success-container': '#E3F2EA',
+        'on-success-container': '#14422C',
+        'light-primary': '#AC2D00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D04418',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#964730',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD997C',
+        'light-on-secondary-container': '#762F1A',
+        'light-tertiary': '#005FA0',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0078C9',
+        'light-on-tertiary-container': '#FDFCFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#261814',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EFD4CE',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FFE9E4',
+        'light-surface-container-high': '#FDE2DB',
+        'light-surface-container-highest': '#F8DDD6',
+        'light-on-surface': '#261814',
+        'light-surface-variant': '#FFDBD1',
+        'light-on-surface-variant': '#5A413A',
+        'light-outline': '#8E7068',
+        'light-outline-variant': '#E2BFB5',
+        'light-inverse-surface': '#3D2D28',
+        'light-inverse-on-surface': '#FFEDE8',
+        'light-inverse-primary': '#FFB5A0',
+        'dark-primary': '#FFB5A0',
+        'dark-on-primary': '#5F1500',
+        'dark-primary-container': '#F75F32',
+        'dark-on-primary-container': '#240400',
+        'dark-secondary': '#FFB5A0',
+        'dark-on-secondary': '#5B1B07',
+        'dark-secondary-container': '#78301B',
+        'dark-on-secondary-container': '#FF9B7E',
+        'dark-tertiary': '#9FCAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#3595EB',
+        'dark-on-tertiary-container': '#000E20',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100C',
+        'dark-on-background': '#F8DDD6',
+        'dark-surface': '#1D100C',
+        'dark-surface-dim': '#1D100C',
+        'dark-surface-bright': '#463531',
+        'dark-surface-container-lowest': '#170B08',
+        'dark-surface-container-low': '#261814',
+        'dark-surface-container': '#2B1C18',
+        'dark-surface-container-high': '#362622',
+        'dark-surface-container-highest': '#41312C',
+        'dark-on-surface': '#F8DDD6',
+        'dark-surface-variant': '#5A413A',
+        'dark-on-surface-variant': '#E2BFB5',
+        'dark-outline': '#A98A81',
+        'dark-outline-variant': '#5A413A',
+        'dark-inverse-surface': '#F8DDD6',
+        'dark-inverse-on-surface': '#3D2D28',
+        'dark-inverse-primary': '#B02E00',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-light-surface flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Contextual Task Flow Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-3 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <!-- COMPONENT: button-icon -->
+        <a href="/cart/" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Go back to cart" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Checkout</h1>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Madras Spice House · 20–28 min</span>
+        </div>
+      </div>
+      <div class="inline-flex items-center gap-1 text-success">
+        <span class="material-symbols-outlined text-body-lg" aria-hidden="true">lock</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Encrypted</span>
+      </div>
+    </header>
+
+    <!-- Main Payment Content -->
+    <main class="flex-1 px-page-margin pt-4 pb-28 flex flex-col gap-5">
+      <!-- Delivery Address Card -->
+      <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-4 flex items-center justify-between gap-3">
+        <div class="flex items-start gap-3">
+          <div class="w-9 h-9 rounded-full bg-light-surface-container flex items-center justify-center text-light-primary shrink-0">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <h2 data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">742 Evergreen Ave, Apt 4B</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Leave at front door · Ring bell once</p>
+          </div>
+        </div>
+        <button type="button" data-design-text-token="label-md" class="font-label text-label-md text-light-primary shrink-0">Edit</button>
+      </section>
+
+      <!-- Courier Tip -->
+      <section class="flex flex-col gap-2.5">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Courier tip</h2>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">100% goes to your driver</span>
+        </div>
+        <div class="grid grid-cols-4 gap-2">
+          <button type="button" class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant py-2 font-label text-label-md text-light-on-surface tabular-nums">$2.00</button>
+          <button type="button" aria-pressed="true" class="rounded-full bg-light-primary text-light-on-primary py-2 font-label text-label-md tabular-nums">$3.00</button>
+          <button type="button" class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant py-2 font-label text-label-md text-light-on-surface tabular-nums">$5.00</button>
+          <button type="button" class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant py-2 font-label text-label-md text-light-on-surface">Other</button>
+        </div>
+      </section>
+
+      <!-- Payment Method -->
+      <section class="flex flex-col gap-2.5">
+        <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Payment method</h2>
+        <div class="flex flex-col gap-2">
+          <label class="flex items-center justify-between rounded-lg bg-light-surface-container-lowest border border-light-primary px-4 py-3.5 cursor-pointer">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">account_balance_wallet</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Google Pay</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Fast one-tap checkout</span>
+              </div>
+            </div>
+            <input type="radio" name="payment_method" checked class="text-light-primary focus:ring-light-primary">
+          </label>
+
+          <label class="flex items-center justify-between rounded-lg bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3.5 cursor-pointer">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-headline-md text-light-on-surface-variant" aria-hidden="true">credit_card</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Visa ending in 4821</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Expires 09/28</span>
+              </div>
+            </div>
+            <input type="radio" name="payment_method" class="text-light-primary focus:ring-light-primary">
+          </label>
+
+          <label class="flex items-center justify-between rounded-lg bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3.5 cursor-pointer">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-headline-md text-light-on-surface-variant" aria-hidden="true">payments</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Cash on delivery</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pay courier at handoff</span>
+              </div>
+            </div>
+            <input type="radio" name="payment_method" class="text-light-primary focus:ring-light-primary">
+          </label>
+        </div>
+      </section>
+
+      <!-- Order Summary -->
+      <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-2">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Items &amp; fees</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">$31.40</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Courier tip</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">$3.00</span>
+        </div>
+        <div class="h-px bg-light-outline-variant my-1"></div>
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Total due</span>
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">$34.40</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sticky Bottom Pay CTA -->
+    <footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-page-margin py-3">
+      <!-- COMPONENT: button-primary -->
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3.5 min-h-12 font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+        <span data-design-text-token="label-lg" class="tabular-nums">Pay $34.40</span>
+      </button>
+    </footer>
+  </div>
+
+
+</body></html>
